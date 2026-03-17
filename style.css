@@ -1,0 +1,10 @@
+.p {border: 20px solid red;
+ padding: 30px; color: red;
+ margin: 10px;
+width: 20px;
+height:30px}
+
+.happy {
+    float:right;
+    margin-right: 10px;
+    height:180px;}
